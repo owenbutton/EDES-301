@@ -1,0 +1,112 @@
+digraph G {
+  graph [rankdir=LR, splines=true, bgcolor="white", pad=0.3, nodesep=0.35, ranksep=1.1, fontname="Helvetica"];
+  node  [shape=plain, fontname="Helvetica", fontsize=11];
+  edge  [arrowhead=none, penwidth=1.6, fontname="Helvetica", fontsize=9];
+
+  label=<<B>Beer Bike Pit Console &mdash; wiring</B><BR/><FONT POINT-SIZE="10">PocketBeagle, 3.3 V logic. All grounds common. Buttons use the internal pull-ups (no resistors).</FONT>>;
+  labelloc=t; fontsize=16;
+
+  pb [label=<
+  <TABLE BORDER="2" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#f3f3f3" COLOR="#333333">
+   <TR><TD COLSPAN="2" BGCOLOR="#333333"><FONT COLOR="white"><B>PocketBeagle</B></FONT></TD></TR>
+   <TR><TD COLSPAN="2" BGCOLOR="#dddddd"><B>P1 header</B></TD></TR>
+   <TR><TD>P1_24</TD><TD PORT="p1_24">VOUT 5 V</TD></TR>
+   <TR><TD>P1_14</TD><TD PORT="p1_14">3.3 V</TD></TR>
+   <TR><TD>P1_22</TD><TD PORT="p1_22">GND</TD></TR>
+   <TR><TD>P1_08</TD><TD PORT="p1_08">SPI0 SCLK</TD></TR>
+   <TR><TD>P1_12</TD><TD PORT="p1_12">SPI0 MOSI</TD></TR>
+   <TR><TD>P1_06</TD><TD PORT="p1_06">SPI0 CS</TD></TR>
+   <TR><TD>P1_04</TD><TD PORT="p1_04">GPIO (D/C)</TD></TR>
+   <TR><TD>P1_34</TD><TD PORT="p1_34">GPIO (RST)</TD></TR>
+   <TR><TD>P1_29</TD><TD PORT="p1_29">GPIO in</TD></TR>
+   <TR><TD>P1_31</TD><TD PORT="p1_31">GPIO in</TD></TR>
+   <TR><TD>P1_33</TD><TD PORT="p1_33">GPIO in</TD></TR>
+   <TR><TD COLSPAN="2" BGCOLOR="#dddddd"><B>P2 header</B></TD></TR>
+   <TR><TD>P2_23</TD><TD PORT="p2_23">3.3 V rail</TD></TR>
+   <TR><TD>P2_21</TD><TD PORT="p2_21">GND rail</TD></TR>
+   <TR><TD>P2_11</TD><TD PORT="p2_11">I2C1 SDA</TD></TR>
+   <TR><TD>P2_09</TD><TD PORT="p2_09">I2C1 SCL</TD></TR>
+   <TR><TD>P2_17</TD><TD PORT="p2_17">GPIO out</TD></TR>
+   <TR><TD>P2_18</TD><TD PORT="p2_18">GPIO out</TD></TR>
+   <TR><TD>P2_20</TD><TD PORT="p2_20">GPIO out</TD></TR>
+   <TR><TD>P2_01</TD><TD PORT="p2_01">PWM1A</TD></TR>
+   <TR><TD COLSPAN="2" BGCOLOR="#dddddd">micro-USB: 5 V power bank (or laptop)</TD></TR>
+  </TABLE>>];
+
+  tft [label=<
+  <TABLE BORDER="2" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#e8f0ff" COLOR="#2a5db0">
+   <TR><TD COLSPAN="2" BGCOLOR="#2a5db0"><FONT COLOR="white"><B>3.5" TFT 480x320</B><BR/>Inland / ILI9486 Pi hat, 26-pin</FONT></TD></TR>
+   <TR><TD PORT="v5">pin 2</TD><TD>5 V</TD></TR>
+   <TR><TD PORT="v33">pin 1</TD><TD>3.3 V</TD></TR>
+   <TR><TD PORT="gnd">pin 6</TD><TD>GND</TD></TR>
+   <TR><TD PORT="sck">pin 23</TD><TD>LCD_SCK</TD></TR>
+   <TR><TD PORT="si">pin 19</TD><TD>LCD_SI</TD></TR>
+   <TR><TD PORT="cs">pin 24</TD><TD>LCD_CS</TD></TR>
+   <TR><TD PORT="rs">pin 18</TD><TD>LCD_RS</TD></TR>
+   <TR><TD PORT="rst">pin 22</TD><TD>RST</TD></TR>
+   <TR><TD PORT="tp">pin 26</TD><TD>TP_CS &rarr; 3.3 V</TD></TR>
+  </TABLE>>];
+
+  btn [label=<
+  <TABLE BORDER="2" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#fff6e0" COLOR="#b07a00">
+   <TR><TD COLSPAN="2" BGCOLOR="#b07a00"><FONT COLOR="white"><B>Push buttons</B> (other leg &rarr; GND)</FONT></TD></TR>
+   <TR><TD PORT="b1">1</TD><TD>START &middot; hold = UNDO / END</TD></TR>
+   <TR><TD PORT="b2">2</TD><TD>RIDER OUT &middot; hold = DNF</TD></TR>
+   <TR><TD PORT="b3">3</TD><TD>LAP</TD></TR>
+  </TABLE>>];
+
+  seg [label=<
+  <TABLE BORDER="2" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#ffecec" COLOR="#b02a2a">
+   <TR><TD COLSPAN="2" BGCOLOR="#b02a2a"><FONT COLOR="white"><B>0.56" 7-segment</B><BR/>HT16K33 backpack, I2C 0x70</FONT></TD></TR>
+   <TR><TD PORT="vp">+</TD><TD>3.3 V (not 5 V)</TD></TR>
+   <TR><TD PORT="vm">&minus;</TD><TD>GND</TD></TR>
+   <TR><TD PORT="d">D</TD><TD>SDA</TD></TR>
+   <TR><TD PORT="c">C</TD><TD>SCL</TD></TR>
+  </TABLE>>];
+
+  lux [label=<
+  <TABLE BORDER="2" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#eaf7ea" COLOR="#2a8a3a">
+   <TR><TD COLSPAN="2" BGCOLOR="#2a8a3a"><FONT COLOR="white"><B>BH1750 light sensor</B><BR/>"light gate", I2C 0x23<BR/>own breadboard, 4-wire cable</FONT></TD></TR>
+   <TR><TD PORT="vcc">VCC</TD><TD>3.3 V</TD></TR>
+   <TR><TD PORT="gnd">GND</TD><TD>GND</TD></TR>
+   <TR><TD PORT="sda">SDA</TD><TD>SDA</TD></TR>
+   <TR><TD PORT="scl">SCL</TD><TD>SCL</TD></TR>
+   <TR><TD>ADDR</TD><TD>not connected</TD></TR>
+  </TABLE>>];
+
+  out [label=<
+  <TABLE BORDER="2" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#f2ecff" COLOR="#6a3ab0">
+   <TR><TD COLSPAN="2" BGCOLOR="#6a3ab0"><FONT COLOR="white"><B>Lap LEDs + buzzer</B></FONT></TD></TR>
+   <TR><TD PORT="l1">LED 1</TD><TD>+ 470 &Omega; &rarr; GND</TD></TR>
+   <TR><TD PORT="l2">LED 2</TD><TD>+ 470 &Omega; &rarr; GND</TD></TR>
+   <TR><TD PORT="l3">LED 3</TD><TD>+ 470 &Omega; &rarr; GND</TD></TR>
+   <TR><TD PORT="bz">Buzzer +</TD><TD>&minus; &rarr; GND</TD></TR>
+  </TABLE>>];
+
+  pb:p1_24:e -> tft:v5:w [color="#d62728"];
+  pb:p1_14:e -> tft:v33:w [color="#ff7f0e"];
+  pb:p1_22:e -> tft:gnd:w [color="#222222"];
+  pb:p1_08:e -> tft:sck:w [color="#2a5db0"];
+  pb:p1_12:e -> tft:si:w  [color="#2a5db0"];
+  pb:p1_06:e -> tft:cs:w  [color="#2a5db0"];
+  pb:p1_04:e -> tft:rs:w  [color="#2a5db0"];
+  pb:p1_34:e -> tft:rst:w [color="#2a5db0"];
+  pb:p1_29:e -> btn:b1:w [color="#b07a00"];
+  pb:p1_31:e -> btn:b2:w [color="#b07a00"];
+  pb:p1_33:e -> btn:b3:w [color="#b07a00"];
+  pb:p2_23:e -> seg:vp:w [color="#ff7f0e"];
+  pb:p2_21:e -> seg:vm:w [color="#222222"];
+  pb:p2_11:e -> seg:d:w  [color="#2a8a3a"];
+  pb:p2_09:e -> seg:c:w  [color="#2a8a3a"];
+  pb:p2_23:e -> lux:vcc:w [color="#ff7f0e", style=dashed];
+  pb:p2_21:e -> lux:gnd:w [color="#222222", style=dashed];
+  pb:p2_11:e -> lux:sda:w [color="#2a8a3a", style=dashed];
+  pb:p2_09:e -> lux:scl:w [color="#2a8a3a", style=dashed];
+  pb:p2_17:e -> out:l1:w [color="#6a3ab0"];
+  pb:p2_18:e -> out:l2:w [color="#6a3ab0"];
+  pb:p2_20:e -> out:l3:w [color="#6a3ab0"];
+  pb:p2_01:e -> out:bz:w [color="#6a3ab0"];
+
+  {rank=same; tft; btn;}
+  {rank=same; seg; lux; out;}
+}

@@ -1,0 +1,29 @@
+#!/bin/bash
+# --------------------------------------------------------------------------
+# Beer Bike Pit Console - start script (used by autoboot)
+# --------------------------------------------------------------------------
+# Copyright 2026 Owen Button  (BSD 3-Clause, see pit_console.py)
+#
+# Configures the pins, then runs the console.  If the program ever crashes
+# it is restarted after 3 seconds, so the console recovers on its own.
+# Output goes to logs/pit_console.log next to this script.
+# Extra arguments are passed through, e.g.  ./run --no-display
+# --------------------------------------------------------------------------
+
+cd "$(dirname "$0")" || exit 1
+# cron starts this with a minimal PATH (no /sbin): add the system folders
+export PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:$PATH"
+mkdir -p logs
+
+bash ./configure_pins.sh >> logs/pit_console.log 2>&1
+
+while true; do
+    echo "=== start $(date) ===" >> logs/pit_console.log
+    python3 pit_console.py "$@" >> logs/pit_console.log 2>&1
+    code=$?
+    echo "=== exited with code $code ===" >> logs/pit_console.log
+    if [ "$code" -eq 3 ]; then
+        exit 0          # power-off combo: the board is shutting down
+    fi
+    sleep 3
+done
