@@ -14,8 +14,6 @@ CSV file after each session. It runs on a 5V power bank.
 * **Demo video:** `https://www.youtube.com/watch?v=z2GV8Y83Fu0`
 * **Course:** EDES 301, Rice University, Fall 2026 – Owen Button
 
-This README covers the **software**. The physical build is on the Hackster page.
-
 ![Race screen](docs/screens/04_riding_final_lap.png)
 
 ---
