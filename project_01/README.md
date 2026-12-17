@@ -1,17 +1,17 @@
 <h1>Beer Bike Pit Console</h1>
 
-A handheld race timer for the Brown College Bike Team at Rice University's Beer Bike,
-built on a PocketBeagle. Three push buttons and a BH1750 light-sensor "light gate" record
-every pit exit, lap and pit stop to the hundredth of a second. A 3.5" 480x320 colour
-screen shows the live lap, a full team scoreboard and pit times. A 4-digit 7-segment
-display, three lap LEDs and a buzzer give feedback without looking at the screen.
+Handheld pit console for the Brown Bike Team for Beer Bike race day and training,
+built on a PocketBeagle. A 3.5" color screen displays the primary race interface,
+including race rosters, lap splits, etc. A 7-segment display shows overall rider leg times,
+3 LEDs display which lap of the rider's leg they're on, and a buzzer gives audio feedback
+for button inputs. The console currently uses 3 buttons.
 
-It runs the **Mens, Womens and Alumni relays** and **Mens / Womens time trials**, handles
-**DNFs with alternates**, can **undo** any event, saves results to CSV after every press,
-and runs on its own from a phone power bank.
+It runs the **Mens, Womens and Alumni** race formats, as well as 2 lap and 3 lap time trials.
+DNF and undo functionality is also built in. Race and time trial results are saved to a
+CSV file after each session. It runs on a 5V power bank.
 
 * **Hackster.io page (build, parts, photos, video):** `<add your Hackster link here>`
-* **Demo video:** `<add your YouTube link here>`
+* **Demo video:** `https://www.youtube.com/watch?v=z2GV8Y83Fu0`
 * **Course:** EDES 301, Rice University, Fall 2026 – Owen Button
 
 This README covers the **software**. The physical build is on the Hackster page.
