@@ -10,6 +10,11 @@ It runs the **Mens, Womens and Alumni** race formats, as well as 2 lap and 3 lap
 DNF and undo functionality is also built in. Race and time trial results are saved to a
 CSV file after each session. It runs on a 5V power bank.
 
+I've also added a light gate to help automate rider lap timing. In theory, as a rider crosses
+the line, the change in light level across the sensor will trigger the LAP button function
+automatically, but this is relatively finicky compared to a more robust beam break sensor,
+and as such is currently more of a demo.
+
 * **Hackster.io page (build, parts, photos, video):** `<add your Hackster link here>`
 * **Demo video:** `https://www.youtube.com/watch?v=z2GV8Y83Fu0`
 * **Course:** EDES 301, Rice University, Fall 2026 – Owen Button
