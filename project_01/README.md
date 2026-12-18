@@ -15,7 +15,7 @@ the line, the change in light level across the sensor will trigger the LAP butto
 automatically, but this is relatively finicky compared to a more robust beam break sensor,
 and as such is currently more of a demo.
 
-* **Hackster.io page (build, parts, photos, video):** `<add your Hackster link here>`
+* **Hackster.io page (build, parts, photos, video):** `https://www.hackster.io/ob18/beer-bike-pit-crew-timing-console-ff31ff`
 * **Demo video:** `https://www.youtube.com/watch?v=z2GV8Y83Fu0`
 * **Course:** EDES 301, Rice University, Fall 2026 – Owen Button
 
