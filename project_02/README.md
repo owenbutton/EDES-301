@@ -1,13 +1,9 @@
 <h1>Beer Bike Pit Console Cape (PCB)</h1>
 
-A PocketBeagle carrier board for the [Beer Bike Pit Console](../project_01), the race timer from
-Project 1. It replaces the breadboard with one board.
-
-The Inland 3.5" screen plugs into a 26-pin header on top, and the PocketBeagle plugs in face-down
-underneath. Below the screen, the three buttons sit in the bottom-left corner and the three lap
-LEDs in the bottom-right. The buzzer sits under the screen. Two JST-XH connectors on the right edge
-take the 7-segment display and the light sensor. The pin map is the same as Project 1, so the
-software runs unchanged.
+My Project 2 is a PCB built to serve as the base for my Beer Bike Pit Console I developed in Project 1 (see folder for more information).
+The device is built around a PocketBeagle and Inland 3.5" screen, which plug directly into the PCB alongside a user interface
+consisting of 3 buttons, 3 LEDs, a 7-segment display, and a buzzer. A demo light sensor for automating biker lap times is also included
+on the PCB. The PCB replaces the prototype's breadboard.
 
 * Board size: 100 x 92 mm (3.94" x 3.62"), 2 layers, 1.6 mm, Rev A
 * EDA tool: KiCad 10
@@ -37,7 +33,7 @@ Every symbol and footprint on the schematic and board is in the project library
 Two were created from development boards:
 
 * `PocketBeagle` symbol and `PocketBeagle_Cape_Socket` footprint: all 72 P1/P2 pins with
-  their GPIO names. The pad pattern comes from the PocketBeagle's own KiCad layout. The
+  their GPIO names. Pad pattern comes from the PocketBeagle's own KiCad layout. The
   footprint is drawn face-up and placed on the bottom of the board, so the PocketBeagle hangs
   face-down with its USB port at the left edge.
 * `Inland_3.5in_TFT` symbol and `Inland_3.5in_TFT_Hat` footprint: the screen's 26-pin
@@ -59,7 +55,7 @@ libraries.
 | I2C1 | J2 (HT16K33 7-segment, 0x70), J3 (BH1750 light sensor, 0x23) | SCL P2_09, SDA P2_11 |
 | Power | from the PocketBeagle | 5 V from P1_24/P2_13, 3.3 V from P1_14/P2_23, GND P1_16/P1_22/P2_15/P2_21 |
 
-The circuit matches the Project 1 breadboard. The one addition is R1-R3, 10k pull-ups that back
+Circuit matches the Project 1 breadboard. The one addition is R1-R3, 10k pull-ups that back
 up the PocketBeagle's internal button pull-ups.
 
 ## Pin map
