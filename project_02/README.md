@@ -8,7 +8,7 @@ on the PCB. The PCB replaces the prototype's breadboard.
 * Board size: 100 x 92 mm (3.94" x 3.62"), 2 layers, 1.6 mm, Rev A
 * EDA tool: KiCad 10
 
-The mechanical and system block diagrams are in [`docs/EDES301_project_02_Owen_Button.pptx`](docs/EDES301_project_02_Owen_Button.pptx).
+Mechanical and system block diagrams are in [`docs/EDES301_project_02_Owen_Button.pptx`](docs/EDES301_project_02_Owen_Button.pptx).
 
 ## Layout
 
