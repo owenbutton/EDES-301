@@ -1,0 +1,27 @@
+### Footprint positions - created on 2026-12-19T19:33:13 ###
+### Printed by KiCad version 10.0.9
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                        Package                                       PosX       PosY       Rot  Side
+U1        PocketBeagle               PocketBeagle_Cape_Socket                   28.3750   -30.0000    0.0000  bottom
+BZ1       Buzzer                     Buzzer_12x9.5RM7.6                         71.2000   -38.0000    0.0000  top
+D1        LAP_1                      LED_D5.0mm                                 68.7300   -78.0000    0.0000  top
+D2        LAP_2                      LED_D5.0mm                                 77.7300   -78.0000    0.0000  top
+D3        LAP_3                      LED_D5.0mm                                 86.7300   -78.0000    0.0000  top
+H1        M3                         MountingHole_3.2mm_M3                       4.0000    -4.0000    0.0000  top
+H2        M3                         MountingHole_3.2mm_M3                      96.0000    -4.0000    0.0000  top
+H3        M3                         MountingHole_3.2mm_M3                       4.0000   -88.0000    0.0000  top
+H4        M3                         MountingHole_3.2mm_M3                      96.0000   -88.0000    0.0000  top
+J1        Inland_3.5in_TFT_(KS0214)  Inland_3.5in_TFT_Hat                        7.5000    -3.0000    0.0000  top
+J2        7SEG_(+_-_D_C)             JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal    90.2000   -18.1000   90.0000  top
+J3        LIGHT_(VCC_GND_SCL_SDA)    JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal    90.2000   -32.1000   90.0000  top
+R1        10k                        R_0805_2012Metric                          12.0000   -65.5000   90.0000  top
+R2        10k                        R_0805_2012Metric                          29.0000   -65.5000   90.0000  top
+R3        10k                        R_0805_2012Metric                          46.0000   -65.5000   90.0000  top
+R4        470                        R_0805_2012Metric                          70.0000   -70.5000    0.0000  top
+R5        470                        R_0805_2012Metric                          79.0000   -70.5000    0.0000  top
+R6        470                        R_0805_2012Metric                          88.0000   -70.5000    0.0000  top
+SW1       START                      SW_PUSH-12mm                                5.7500   -75.5000    0.0000  top
+SW2       RIDER_OUT                  SW_PUSH-12mm                               22.7500   -75.5000    0.0000  top
+SW3       LAP                        SW_PUSH-12mm                               39.7500   -75.5000    0.0000  top
+## End
