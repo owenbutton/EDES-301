@@ -62,14 +62,6 @@ libraries.
 The circuit matches the Project 1 breadboard. The one addition is R1-R3, 10k pull-ups that back
 up the PocketBeagle's internal button pull-ups.
 
-## Design rules
-
-* Signal: 10 mil (0.254 mm) trace / 10 mil space (netclass `Default`)
-* Power and ground (+5V, +3V3, GND): 15 mil (0.381 mm) trace / 15 mil space (netclass `Power`)
-* Vias: 12 mil (0.3 mm) drill / 24 mil (0.6 mm) pad
-* Copper to board edge: 0.5 mm
-* Ground pour on both layers, tied together with stitching vias
-
 ## Pin map
 
 Same as Project 1. See `../project_01/README.md` (Wiring).
