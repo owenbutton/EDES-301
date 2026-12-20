@@ -12,8 +12,6 @@ software runs unchanged.
 * Board size: 100 x 92 mm (3.94" x 3.62"), 2 layers, 1.6 mm, Rev A
 * EDA tool: KiCad 10
 
-![Mechanical stack-up](docs/mechanical_block_diagram.png)
-
 The mechanical and system block diagrams are in [`docs/EDES301_project_02_Owen_Button.pptx`](docs/EDES301_project_02_Owen_Button.pptx).
 
 ## Layout
