@@ -1,0 +1,10 @@
+Designator,Manufacturer,MPN,Quantity,Description,Footprint,MacroFab
+BZ1,CUI Devices,CEM-1203(42),1,"Magnetic buzzer 12 mm, passive (PWM driven)",Buzzer_12x9.5RM7.6,DNP (hand-solder)
+"D1,D2,D3",Kingbright,WP7113ID,3,"LED 5 mm red, THT",LED_D5.0mm,DNP (hand-solder)
+J1,Sullins Connector Solutions,PEC13DAAN,1,"2x13 male header, 0.1in, for the Inland 3.5in ILI9486 screen",Inland_3.5in_TFT_Hat,DNP (hand-solder)
+J2,JST,S4B-XH-A(LF)(SN),1,"JST-XH 4-pin side entry, HT16K33 7-segment backpack",JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,DNP (hand-solder)
+J3,JST,S4B-XH-A(LF)(SN),1,"JST-XH 4-pin side entry, BH1750 light sensor",JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,DNP (hand-solder)
+"R1,R2,R3",Yageo,RC0805FR-0710KL,3,Resistor 10k 1% 0805,R_0805_2012Metric,Place (house part)
+"R4,R5,R6",Yageo,RC0805FR-07470RL,3,Resistor 470R 1% 0805,R_0805_2012Metric,Place (house part)
+"SW1,SW2,SW3",Omron,B3F-4055,3,"Tactile switch 12x12 mm, THT",SW_PUSH-12mm,DNP (hand-solder)
+U1,Sullins Connector Solutions,PPTC182LFBN-RC,2,"2x18 female header socket, 0.1in, for PocketBeagle (board plugs in face-down underneath)",PocketBeagle_Cape_Socket,DNP (hand-solder)

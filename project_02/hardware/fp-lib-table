@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "Pit_Console_Cape")(type "KiCad")(uri "${KIPRJMOD}/Pit_Console_Cape.pretty")(options "")(descr "Pit Console Cape footprints"))
+)
